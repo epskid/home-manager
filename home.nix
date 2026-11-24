@@ -15,13 +15,14 @@
     ./cli/apps.nix
     ./cli/fish.nix
     ./cli/helix.nix
-    ./cli/podman.nix
     ./cli/terminal.nix
     ./cli/zellij.nix
 
     ./gui/apps.nix
     ./gui/games.nix
     ./gui/theming.nix
+
+    ./sys/podman.nix
   ];
 
   home.username = "jackblack";
