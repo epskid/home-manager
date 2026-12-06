@@ -23,6 +23,7 @@
     ./gui/theming.nix
 
     ./sys/podman.nix
+    ./sys/syncthing.nix
   ];
 
   home.username = "jackblack";
