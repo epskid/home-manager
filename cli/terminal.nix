@@ -6,7 +6,7 @@
     server.enable = false; # i keep getting wierd segfaults =(
     settings = {
       main = {
-        font = "CaskaydiaCove Nerd Font:size=12";
+        font = "Hurmit Nerd Font:size=12";
         term = "xterm-256color";
         pad = "10x10 center";
       };
