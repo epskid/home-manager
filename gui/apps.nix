@@ -28,6 +28,7 @@ in
 
     # 3d
     blender
+    cura-appimage
 
     # audio
     spotify
