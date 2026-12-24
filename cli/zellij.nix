@@ -52,24 +52,13 @@
         {
           default_tab_template._children = [
             {
-              pane = {
-                borderless = true;
-                plugin = {
-                  location = "zellij:tab-bar";
-                };
-                size = 1;
-              };
-            }
-            {
               children = { };
             }
             {
               pane = {
-                borderless = true;
-                plugin = {
-                  location = "zellij:status-bar";
-                };
+                plugin.location = "compact-bar";
                 size = 1;
+                borderless = true;
               };
             }
           ];
