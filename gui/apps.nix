@@ -24,7 +24,14 @@ in
   home.packages = with pkgs; [
     # 2d
     gimp
-    aseprite
+    # poopy da panty https://www.mail-archive.com/cfe-commits%40lists.llvm.org/msg593502.html
+    (aseprite.override {
+      skia-aseprite = (
+        skia-aseprite.override {
+          clangStdenv = llvmPackages_21.stdenv;
+        }
+      );
+    })
 
     # 3d
     blender
